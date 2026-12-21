@@ -1,1 +1,1 @@
-window.PANEL_RELAY_CONFIG = {"builtin":false,"name":"tmux-panel.duckdns.org","port":7681,"allowCidrs":[],"caFingerprint":"0B:DA:C9:89:1E:E1:65:18:9A:7C:5A:46:BE:F1:62:72:1F:5F:03:7E:AE:6B:76:12:84:B3:1E:B4:9D:D7:5B:F6"};
+window.PANEL_RELAY_CONFIG = {"builtin":false,"name":"tmux-panel.duckdns.org","port":7681,"allowCidrs":["30.0.0.0/8"],"caFingerprint":"0B:DA:C9:89:1E:E1:65:18:9A:7C:5A:46:BE:F1:62:72:1F:5F:03:7E:AE:6B:76:12:84:B3:1E:B4:9D:D7:5B:F6"};
